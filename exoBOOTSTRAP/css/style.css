@@ -1,0 +1,49 @@
+.taille {
+    width: 50%;
+}
+
+@media (max-width: 999px){
+    .taille {
+        width: 100%;
+    }
+}
+
+.text-violet {
+    color: rgba(93, 27, 155, 0.788);
+    border: 1px solid rgba(93, 27, 155, 0.788);
+}
+
+.ar-ligne {
+   background: url(../images/7475145_3672377.jpg);
+   background-position: center;
+   background-repeat: no-repeat;
+   background-size: cover;
+}
+
+.overlay {
+   position: absolute;
+   top: 0;
+   bottom: 0;
+   right: 0;
+   left: 0;
+   background: linear-gradient(rgb(10, 10, 10), rgba(13, 13, 13, 0.255) 70%);
+}
+
+.rond {
+    width: 50px;
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 2px solid #e17209;
+    background-color: #ca631a75;
+}
+
+.hover-card {
+    transition: all 0.5s ease;
+
+}
+
+.hover-card:hover {
+    transform: translatey(-10px);
+}
